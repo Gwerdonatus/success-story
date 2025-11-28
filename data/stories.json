@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "From Zero to Hired: How I Broke Into Software Development With No Degree and No Connections",
+    "category": "Technology",
+    "subcategory": "Software Development",
+    "author": "Alice Johnson",
+    "content": "I was 18, working a dead-end retail job, and felt completely lost. Everyone around me was going to college, but I couldn’t afford it. One day I stumbled across freeCodeCamp and something clicked — I wanted to build things that worked.\n\nFor the first three months I studied 10–12 hours a day after work. I’d wake up at 5 a.m., code before my shift, then study again at night until my eyes burned. I failed LeetCode problems hundreds of times. I cried when I couldn’t understand recursion. But I kept a rule: never end the day without solving at least one problem, even if it took six hours.\n\nI built 27 small projects — nothing fancy: a weather app, a to-do list with local storage, a movie search app using an API. I deployed every single one to GitHub and wrote detailed READMEs because I read that recruiters actually look at them.\n\nI started contributing to open source in month 7. My first PR was fixing a typo. Then I fixed a bug in a CSS library. Then I added a dark mode feature. Each merge gave me confidence that my code was good enough for the real world.\n\nI applied to 187 jobs. Got 163 rejections, 20 ghostings, and 4 interviews. In every interview I was honest: 'I don’t have a degree, but here are 27 projects and 41 merged PRs.' My third interview was with a startup that valued builders over credentials. I got the offer at $72k — more than my parents made combined.\n\nToday I’m a senior engineer making over $180k, fully remote, and I mentor three junior devs for free every week. The lesson that changed everything? Progress compounds faster than people think. Two hours a day for one year beats 12 hours a day for one month. Show up when it’s hard — that’s the part most people quit.",
+    "claps": 1247,
+    "slug": "breaking-into-software-development",
+    "date": "2025-11-27",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "From IT Helpdesk to Red Team Lead: My Cybersecurity Career Switch at 31",
+    "category": "Technology",
+    "subcategory": "Cyber Security",
+    "author": "Mark Thompson",
+    "content": "I was 31, married, with a baby on the way, stuck resetting passwords for $48k a year. I loved computers but hated feeling replaceable.\n\nCybersecurity looked exciting but impossible — everyone had degrees or military backgrounds. Then I found TryHackMe and Hack The Box. I started doing one room every night after putting my daughter to sleep. I kept a notebook of every command I didn’t understand and researched it the next day.\n\nI spent $800 I couldn’t afford on the OSCP lab. Failed the exam the first time — cried in my car for 45 minutes. Studied harder, passed on the second try. That cert changed everything.\n\nI rewrote my resume to focus on what I could do, not where I went to school. I joined every Discord, subreddit, and local meetup. One guy I met at a coffee shop meetup referred me to his company. I started as a junior penetration tester at $95k.\n\nThree years later I’m a red team lead making $195k + bonus, traveling to Vegas for Black Hat, and teaching CTFs on weekends. The secret? I stopped waiting to feel ready. I started acting like the person I wanted to become before I had permission.",
+    "claps": 892,
+    "slug": "cybersecurity-career-leap",
+    "date": "2025-11-26",
+    "featured": false
+  },
+  {
+    "id": "3",
+    "title": "How I Went From Bedroom Coder to Publishing AI Papers at Google",
+    "category": "Technology",
+    "subcategory": "AI & Machine Learning",
+    "author": "Sophia Lee",
+    "content": "I studied psychology, not computer science. In 2020 I got obsessed with GPT-2 and taught myself Python using fast.ai courses at 2x speed.\n\nI spent 18 months reproducing research papers line-by-line. I failed so many times my GPU caught fire once (literally). But every failed experiment taught me something the tutorials never mentioned.\n\nI started tweeting my findings — tiny threads about attention mechanisms, gradient clipping tricks, weird bugs in PyTorch. One thread went viral. A researcher from DeepMind DM’d me asking to collaborate. We published a paper together. Then another.\n\nI applied to Google AI residency with zero formal credentials and five published papers. Got in. Now I’m a full-time research scientist working on multimodal models.\n\nThe turning point? I stopped trying to be perfect and started shipping messy experiments publicly. Visibility beats perfection every single time.",
+    "claps": 2103,
+    "slug": "ai-research-journey",
+    "date": "2025-11-25",
+    "featured": false
+  },
+  {
+    "id": "4",
+    "title": "I Left Investment Banking to Become a Data Scientist at 360 — Here’s Exactly How",
+    "category": "Technology",
+    "subcategory": "Data Science",
+    "author": "Daniel Kim",
+    "content": "I was making $300k+ in finance but hated my life. Spreadsheets felt like prison.\n\nI quit without a plan and gave myself 12 months to break into data science. I did Springboard’s bootcamp, then spent 6 months building end-to-end projects: customer churn prediction, price elasticity models, recommendation engines — all with public datasets and deployed Streamlit apps.\n\nI cold-DM’d 150 data scientists on LinkedIn with personalized messages about their work. 12 replied. 3 gave me mock interviews. One referred me to Meta.\n\nI got the job at $180k base. Now I lead a team of 8. The biggest lesson? Skills + proof of work + genuine relationships beats pedigree every time.",
+    "claps": 1567,
+    "slug": "data-science-transformation",
+    "date": "2025-11-24",
+    "featured": true
+  },
+  {
+    "id": "5",
+    "title": "I Lost 110 Pounds and Kept It Off for 7 Years — This Is What Actually Worked",
+    "category": "Health",
+    "subcategory": "Fitness",
+    "author": "Emily Davis",
+    "content": "At my heaviest I was 265 lbs, pre-diabetic, and depressed. I tried keto, juice cleanses, everything — nothing stuck.\n\nWhat finally worked: I stopped dieting and started logging. Every single bite for 18 months. No cheat days. I walked 10k steps daily while listening to podcasts. I lifted weights 4x a week using Starting Strength.\n\nThe mental game was harder than the physical. I had to learn to sit with cravings instead of feeding them. I read 40 books on behavior change. Therapy helped me realize food was my emotional anesthesia.\n\nSeven years later I’m 155 lbs, run ultra-marathons, and coach 40 clients. Sustainable change isn’t sexy — it’s boring, consistent, and honest.",
+    "claps": 3421,
+    "slug": "fitness-motivation-story",
+    "date": "2025-11-23",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "title": "I Had Three Panic Attacks a Week — Now I Help Thousands Do the Same",
+    "category": "Health",
+    "subcategory": "Mental Health",
+    "author": "James Carter",
+    "content": "College sophomore year I couldn’t leave my dorm without a panic attack. Thought I was dying daily.\n\nTherapy + SSRIs saved my life, but what really changed everything was radical honesty. I started posting on Instagram about my worst days — the shaking, the dissociation, the shame.\n\nPeople flooded my DMs saying 'me too.' I created a private group chat that grew to 300 people. We did daily check-ins, shared coping tools, held each other accountable.\n\nToday I run a nonprofit that’s helped over 12,000 people access therapy. My panic attacks are rare and manageable. Vulnerability didn’t weaken me — it became my superpower.",
+    "claps": 4892,
+    "slug": "mental-health-advocacy",
+    "date": "2025-11-22",
+    "featured": true
+  },
+  {
+    "id": "7",
+    "title": "From Coffee Fetcher to VP at Goldman Sachs in 9 Years",
+    "category": "Finance",
+    "subcategory": "Investment Banking",
+    "author": "Olivia Martinez",
+    "content": "First-generation college grad from a state school. Started as an analyst fetching coffee and fixing pitchbook typos at 2 a.m.\n\nI said yes to every crappy task. Learned financial modeling by redoing seniors’ work after hours. Asked dumb questions constantly. Built a reputation as the person who never dropped the ball.\n\nGot screamed at by MDs, worked 100-hour weeks, gained 30 lbs from stress eating. But I outworked everyone. Promoted every 18–24 months.\n\nNow I’m the youngest VP in my group, mentor first-gen analysts, and negotiate nine-figure deals. The game isn’t fair — but effort is the one variable you fully control.",
+    "claps": 923,
+    "slug": "investment-banking-success",
+    "date": "2025-11-21",
+    "featured": false
+  },
+  {
+    "id": "8",
+    "title": "How I Became a CPA and Built a 7-Figure Accounting Firm With No Rich Parents",
+    "category": "Finance",
+    "subcategory": "Accounting",
+    "author": "Liam Smith",
+    "content": "Worked nights as a security guard to pay for community college. Studied for the CPA exam using only library books and Becker review (on a payment plan).\n\nFailed REG twice. Passed FAR on the fourth try. Took me 26 months total — most people quit after 18.\n\nStarted doing taxes for friends on the side. Built systems, raised prices, hired my first employee at $120k revenue. Now we serve 400+ clients and clear seven figures.\n\nPeople think accounting is boring. I think predictable cash flow and work-life balance at 35 is the ultimate flex.",
+    "claps": 678,
+    "slug": "accounting-career-growth",
+    "date": "2025-11-20",
+    "featured": false
+  },
+  {
+    "id": "9",
+    "title": "I Taught Myself to Teach — Now My Courses Have 1.2 Million Students",
+    "category": "Education",
+    "subcategory": "Teaching",
+    "author": "Mia Wilson",
+    "content": "I was a shy high school teacher making $42k. Started recording YouTube videos in my bedroom with a $30 microphone because I hated how dry textbooks were.\n\nFirst 50 videos got under 100 views each. Kept going. Learned video editing, thumbnail design, storytelling. Studied MrBeast, Ali Abdaal, and TED Talks obsessively.\n\nOne video on photosynthesis exploded to 5 million views. Used the revenue to quit teaching and go full-time. Built a team, launched courses, now generate multiple seven figures helping kids actually understand science.\n\nTeaching isn’t about credentials — it’s about caring enough to make hard things feel simple.",
+    "claps": 2876,
+    "slug": "teaching-passion",
+    "date": "2025-11-19",
+    "featured": true
+  },
+  {
+    "id": "10",
+    "title": "I Failed 3 Startups Before Building One That Sold for 8 Figures",
+    "category": "Entrepreneurship",
+    "subcategory": "Startups",
+    "author": "Noah Brown",
+    "content": "Startup #1: marketplace for college textbooks — crushed by Amazon.\nStartup #2: social network for dog owners — ran out of money in 11 months.\nStartup #3: B2B SaaS tool no one wanted.\n\nI was broke, depressed, and almost gave up. Then I did one thing differently: I spent 3 months talking to 100 potential customers before writing a single line of code.\n\nBuilt an MVP in 6 weeks. First paying customer in week 7. Raised a seed round at $8M valuation. Sold the company 4 years later for 8 figures.\n\nThe difference between my failures and success? I stopped falling in love with ideas and started falling in love with problems people would pay to solve.",
+    "claps": 4129,
+    "slug": "startup-founder-story",
+    "date": "2025-11-18",
+    "featured": false
+  }
+]
